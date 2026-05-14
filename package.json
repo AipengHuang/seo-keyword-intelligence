@@ -1,0 +1,21 @@
+{
+  "name": "seo-keyword-intelligence",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "skills/*"
+  ],
+  "scripts": {
+    "lint": "eslint packages/ skills/",
+    "lint:fix": "eslint packages/ skills/ --fix"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "@typescript-eslint/eslint-plugin": "^8.59.3",
+    "@typescript-eslint/parser": "^8.59.3",
+    "eslint": "^10.3.0",
+    "typescript": "^6.0.3"
+  }
+}

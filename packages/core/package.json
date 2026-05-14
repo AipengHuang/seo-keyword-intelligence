@@ -1,0 +1,25 @@
+{
+  "name": "seo-skill-core",
+  "version": "1.0.0",
+  "description": "Core library for SEO keyword intelligence skills — DataForSEO API client, scoring engine, workspace manager",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "dataforseo",
+    "agent-skill",
+    "openclaw",
+    "claude-code",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "license": "MIT"
+}

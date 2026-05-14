@@ -1,0 +1,11 @@
+{
+  "name": "seo-keyword-metrics",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "seo-skill-core": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
